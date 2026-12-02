@@ -1,5 +1,4 @@
 import { Park } from "../../app/inteface/park";
-declare var google;
 
 export class CustomMarker extends google.maps.Marker{
   parkData:Park
